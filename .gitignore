@@ -1,0 +1,9 @@
+# Dataset MovieLens
+rating.csv
+movie.csv
+ratings.csv
+movies.csv
+dataset/
+
+# Hasil benchmark
+hasil_benchmark.csv
